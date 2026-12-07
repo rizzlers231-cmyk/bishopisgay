@@ -1,0 +1,9 @@
+{
+  "name": "gillagunz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GILLAGUNZ: online multiplayer FPS with sandbox gore",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
